@@ -1,0 +1,11 @@
+# Environnement
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+
+# Fichiers lourds recréés par les notebooks (limite GitHub : 100 Mo par fichier)
+modeles_hf/
+checkpoints/
+adaptateur/
+modele_fusionne/

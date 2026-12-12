@@ -1,0 +1,17 @@
+[project]
+name = "activite6-fine-tuning-lora"
+version = "0.1.0"
+description = "Activité pratique N°6 — Fine-tuning LoRA de Qwen2.5-1.5B-Instruct pour une classification de tâches en JSON"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "peft>=0.22.0",
+    "python-dotenv>=1.2.5",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
+    "trl>=1.21.0",
+]
