@@ -1,0 +1,89 @@
+{
+  "modele_base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "json_valide": 1.0,
+  "json_recuperable": 1.0,
+  "categorie": 0.8571428571428571,
+  "priorite": 0.7142857142857143,
+  "bloquant": 0.7142857142857143,
+  "exact": 0.5714285714285714,
+  "champs_en_trop": 0.0,
+  "details": [
+    {
+      "tache": "Ajouter la pagination sur la liste des commandes",
+      "obtenu": "{\"categorie\": \"developpement\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "developpement",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": true
+    },
+    {
+      "tache": "L'application plante au démarrage sur Android 14",
+      "obtenu": "{\"categorie\": \"bug\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "bug",
+        "priorite": "haute",
+        "bloquant": true
+      },
+      "json_strict": true,
+      "correct": false
+    },
+    {
+      "tache": "Rédiger le compte rendu de la réunion d'hier",
+      "obtenu": "{\"categorie\": \"redaction\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "redaction",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": true
+    },
+    {
+      "tache": "Comparer les ventes par région sur les douze derniers mois",
+      "obtenu": "{\"categorie\": \"analyse_donnees\", \"priorite\": \"moyenne\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "analyse_donnees",
+        "priorite": "moyenne",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": true
+    },
+    {
+      "tache": "Déclarer les notes de frais du déplacement à Lyon",
+      "obtenu": "{\"categorie\": \"administratif\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "administratif",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": true
+    },
+    {
+      "tache": "Un client demande un remboursement pour une commande arrivée endommagée",
+      "obtenu": "{\"categorie\": \"support_client\", \"priorite\": \"moyenne\", \"bloquant\": true}",
+      "attendu": {
+        "categorie": "support_client",
+        "priorite": "haute",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": false
+    },
+    {
+      "tache": "Quel est le meilleur restaurant près de la gare ?",
+      "obtenu": "{\"categorie\": \"reunion\", \"priorite\": \"basse\", \"bloquant\": false}",
+      "attendu": {
+        "categorie": "autre",
+        "priorite": "basse",
+        "bloquant": false
+      },
+      "json_strict": true,
+      "correct": false
+    }
+  ]
+}
